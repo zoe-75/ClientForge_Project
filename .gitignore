@@ -1,0 +1,82 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Migrations (optional rule - DO NOT commit migrations only if you are early dev solo)
+# If team project later, REMOVE this line
+**/migrations/__pycache__/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Static build (future React/Frontend)
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# Django static collect (optional)
+# =========================
+staticfiles/
+
+# =========================
+# Coverage / testing
+# =========================
+htmlcov/
+.coverage
+.pytest_cache/
+
+# =========================
+# Jupyter (if ever used)
+# =========================
+.ipynb_checkpoints/
+
+
+
+# =========================
+
+readme for stage one.md
+readme for stage two.md
+# =========================
