@@ -1,0 +1,14 @@
+<!doctype html>
+<h1>Your Clients</h1>
+
+<a href="{% url 'client_create' %}">Add Client</a>
+
+<ul>
+    {% for client in clients %}
+        <li>
+            <a href="{% url 'client_detail' client.id %}">
+                {{ client.name }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
